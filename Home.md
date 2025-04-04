@@ -4,7 +4,7 @@
 
 [1주차 (3월 21일 진행) ](https://github.com/DevOpsSociety/Study1team/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-1%ED%8C%80-1%EC%A3%BC%EC%B0%A8-(3%EC%9B%94-21%EC%9D%BC))
 
-[2주차 (3월 28일 진행)]()
+[2주차 (3월 28일 진행)](https://github.com/DevOpsSociety/Study1team/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-1%ED%8C%80-2%EC%A3%BC%EC%B0%A8-(3%EC%9B%94-28%EC%9D%BC))
 
 
 ## 규칙
