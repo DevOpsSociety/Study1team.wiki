@@ -6,6 +6,7 @@
 
 [2주차 (3월 28일 진행)](https://github.com/DevOpsSociety/Study1team/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-1%ED%8C%80-2%EC%A3%BC%EC%B0%A8-(3%EC%9B%94-28%EC%9D%BC))
 
+[3주차 (4월 4일 진행)]()
 
 ## 규칙
 
