@@ -34,6 +34,5 @@
 
 <img src="https://github.com/user-attachments/assets/85ac9b80-831a-4ec3-87fc-3cad144edc9b" width="600" height="400"/>
 
-<img src="https://github.com/user-attachments/assets/c4d6bad7-1481-4784-bbac-973340c4328f" width="600" height="400"/>
-
+<img src="https://github.com/user-attachments/assets/14da51dc-c447-48be-acc4-dcf43b54cafc" width="600" height="400"/>
 
