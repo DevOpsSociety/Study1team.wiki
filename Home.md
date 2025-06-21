@@ -10,6 +10,13 @@
 
 [4주차 (4월 11일 진행)](https://github.com/DevOpsSociety/Study1team/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-1%ED%8C%80-4%EC%A3%BC%EC%B0%A8-(4%EC%9B%94-11%EC%9D%BC))
 
+[5주차 (5월 10일 진행)](https://github.com/DevOpsSociety/Study1team/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-1%ED%8C%80-5%EC%A3%BC%EC%B0%A8-(5%EC%9B%94-10%EC%9D%BC))
+
+[6주차 (5월 23일 진행)](https://github.com/DevOpsSociety/Study1team/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-1%ED%8C%80-6%EC%A3%BC%EC%B0%A8-(5%EC%9B%94-23%EC%9D%BC))
+
+[7주차 (5월 31일 진행)](https://github.com/DevOpsSociety/Study1team/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-1%ED%8C%80-7%EC%A3%BC%EC%B0%A8-(5%EC%9B%94-31%EC%9D%BC))
+
+[8주차 (6월 6일 진행)](https://github.com/DevOpsSociety/Study1team/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-1%ED%8C%80-8%EC%A3%BC%EC%B0%A8-(6%EC%9B%94-6%EC%9D%BC))
 ## 규칙
 
 ### 📚  스터디 규칙
